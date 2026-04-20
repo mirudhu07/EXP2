@@ -1,0 +1,86 @@
+body,
+html {
+margin: 0;
+padding:
+0;
+font-family: 'Arial',
+sans-serif; display: flex;
+justify-content:
+center;
+align-items:
+center; height:
+100vh;
+background-color: #ff0080;
+}
+#gameContainer {
+width: 100%; /* Increase container width */
+max-width: 1000px; /* Increase maximum
+width */ text-align: center;
+padding: 40px; /* Increase padding */
+box-shadow: 0 0 200px rgba(255, 255, 255, 0.555);
+border-radius: 15px; /* Rounded corners for a softer look */
+background: #000000;
+}
+h1 {
+color: #ffffff;
+font-size: 35px; /* Larger title font size */
+}
+h2 {
+color: #ffffff;
+font-size: 32px; /* Larger title font size */
+}
+#choices {
+display: flex;
+justify-content:
+center; flex-wrap:
+wrap;
+margin-top: 40px; /* Increase margin for better spacing */
+}
+#choices button {
+flex: 1 1 150px; /* Increase button size */
+margin: 20px; /* Increase margin around buttons */
+padding: 20px 30px; /* Increase padding for larger buttons
+*/ border: none;
+border-radius: 8px; /* Soften the
+border-radius */ background-color: #685c94;
+color: #ffffff;
+font-size: 24px; /* Increase font size for better visibility */
+cursor: pointer;
+transition: background-color 0.3s ease, transform 0.2s ease;
+}
+#choices button:hover
+{ background-color:
+#ff00f2;
+transform: scale(1.08); /* Slightly larger scale on hover */
+}
+#choices button:active {
+transform: scale(0.92); /* Slightly smaller scale on active */
+}
+#result {
+margin-top: 50px; /* Increase margin for the result
+display */ font-size: 30px; /* Larger font size for results
+*/
+color: #fcfcfc;
+}
+@media (max-width:
+800px) { #choices button
+{
+flex: 1 1 60%; /* Adjust button size on smaller screens for better readability */
+}
+}
+/* Keyframes for
+animations */ @keyframes
+fadeIn {
+from {
+opacity
+: 0;
+}
+to {
+opacity: 1;
+}
+}
+/* Apply animations
+*/ #gameContainer {
+animation: fadeIn 1s
+ease;
+}
